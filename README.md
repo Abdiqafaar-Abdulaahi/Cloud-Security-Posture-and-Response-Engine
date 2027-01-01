@@ -38,3 +38,20 @@ One gotcha: aws events put-events does not work for the aws.securityhub source. 
 ## Clean up
 
 terraform destroy   
+
+
+
+## Screenshots
+
+### EventBridge Rule and Lambda Target
+![EventBridge Rule](screenshots/eventbridge-rule.png)
+
+### Security Hub Finding
+![Security Hub Finding](screenshots/security-hub-finding.png)
+
+### Lambda Logs
+![Lambda Logs](screenshots/lambda-logs.png)
+
+### Email Alert
+![Email Alert](screenshots/email_alert.png)
+
